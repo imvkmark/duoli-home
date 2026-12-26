@@ -1,6 +1,6 @@
 # Wulicode
 
-基于 Astro 的 Markdown 技术文章站，https://www.wulicode.com。
+基于 Astro 的 Markdown 技术文章站，https://www.sour-lemon.com。
 
 需要 Node.js 24+、pnpm 12.21.0。
 

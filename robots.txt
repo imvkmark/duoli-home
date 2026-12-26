@@ -1,2 +1,2 @@
 User-agent: *
-Sitemap: https://www.wulicode.com/sitemap.xml
+Sitemap: https://www.sour-lemon.com/sitemap-index.xml

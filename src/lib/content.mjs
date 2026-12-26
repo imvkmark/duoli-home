@@ -7,7 +7,7 @@ import anchor from 'markdown-it-anchor';
 import container from 'markdown-it-container';
 import { createHighlighter, bundledLanguages } from 'shiki';
 import sanitizeHtml from 'sanitize-html';
-import { categoryNames } from './site.mjs';
+import { categoryNames, site } from './site.mjs';
 
 const root = process.cwd();
 const docs = path.join(root, 'docs');
@@ -147,7 +147,7 @@ export function getPages() {
 }
 export function normalizeLink(href, currentId = 'index') {
   if (!href || /^(?:[a-z][a-z\d+.-]*:|#|\/\/)/i.test(href)) return href;
-  const url = new URL(href, `https://www.wulicode.com/${currentId}.html`);
+  const url = new URL(href, `${site.url}/${currentId}.html`);
   let pathname = decodeURI(url.pathname);
   if (pathname.endsWith('.md')) pathname = pathname.slice(0, -3) + '.html';
   if (pathname.endsWith('/index') || pathname.endsWith('/index.html'))

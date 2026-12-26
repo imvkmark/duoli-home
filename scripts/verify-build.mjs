@@ -23,9 +23,9 @@ for (const page of getPages()) {
   for (const [, href] of html.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)) {
     const link = new URL(
       href.replaceAll('&amp;', '&'),
-      `https://www.wulicode.com${page.url}`,
+      `https://www.sour-lemon.com${page.url}`,
     );
-    if (!['www.wulicode.com', 'wulicode.com'].includes(link.hostname)) continue;
+    if (!['www.sour-lemon.com', 'sour-lemon.com'].includes(link.hostname)) continue;
     assert.ok(
       fs.existsSync(fileFor(link.pathname)),
       `Broken article link: ${page.url} -> ${href}`,
@@ -34,12 +34,12 @@ for (const page of getPages()) {
   assert.match(html, /<html lang="zh-CN"/);
   assert.ok(
     html.includes(
-      'rel="canonical" href="https://www.wulicode.com' +
+      'rel="canonical" href="https://www.sour-lemon.com' +
         encodeURI(page.url) +
         '"',
     ) ||
       html.includes(
-        'rel="canonical" href="https://www.wulicode.com' + page.url + '"',
+        'rel="canonical" href="https://www.sour-lemon.com' + page.url + '"',
       ),
     `Canonical URL missing: ${page.url}`,
   );
@@ -75,7 +75,7 @@ for (const file of [
 // Check every sitemap entry against the actual output and canonical routes.
 const expectedSitemap = new Set(
   ['/', ...getPages().map((page) => page.url), '/articles.html'].map(
-    (url) => new URL(url, 'https://www.wulicode.com').href,
+    (url) => new URL(url, 'https://www.sour-lemon.com').href,
   ),
 );
 const sitemapIndex = fs.readFileSync('dist/sitemap-index.xml', 'utf8');

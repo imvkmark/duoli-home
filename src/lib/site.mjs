@@ -165,7 +165,7 @@ export const relatedSiteGroups = [
 export const site = {
   title: 'Wulicode',
   description: '开发笔记、技术资料与实践记录。生命不息，学习不止。',
-  url: 'https://www.wulicode.com',
+  url: 'https://www.sour-lemon.com',
   logo: '/brand/wulicode-mark.png',
 };
 /** @type {Record<string, string>} */
