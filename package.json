@@ -26,14 +26,14 @@
     "@docsearch/css": "^5.2.0",
     "@docsearch/js": "^5.2.0",
     "@lucide/astro": "^1.77.0",
-    "astro": "^7.4.13",
+    "astro": "^7.5.3",
     "markdown-it-anchor": "^10.1.0",
     "markdown-it-container": "^4.0.0",
     "sanitize-html": "^2.18.2",
     "shiki": "^4.6.0",
     "viewerjs": "^1.11.7"
   },
-  "name": "wulicode-home",
+  "name": "duoli-home",
   "private": true,
   "packageManager": "pnpm@12.21.0",
   "engines": {
