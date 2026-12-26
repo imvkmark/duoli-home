@@ -1,2 +1,7 @@
 allowBuilds:
   esbuild: true
+
+# SVGO 4 pins older selector packages with vulnerable css-what and domutils.
+overrides:
+  'svgo@4>css-select': 7.0.0
+  'svgo@4>css-what': 8.1.0
