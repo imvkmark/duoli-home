@@ -138,14 +138,6 @@ export const relatedSiteGroups = [
     ],
   },
   {
-    id: 'subdomains',
-    title: '框架',
-    sites: [
-      { text: 'Weiran', link: 'https://weiran.wulicode.com' },
-      { text: 'Wuli3', link: 'https://wuli3.wulicode.com' },
-    ],
-  },
-  {
     id: 'demos',
     title: 'Demo',
     sites: [
